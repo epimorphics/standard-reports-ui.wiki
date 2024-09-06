@@ -35,7 +35,7 @@ Obtaining an ECR image requires:
 This configures the Docker daemon to use the credential helper for all Amazon
 ECR registries.
 
-To use a credential helper for a specific ECR registry[^1], create a
+To use a credential helper for a specific ECR registry, create a
 `credHelpers` section with the URI of your ECR registry:
 
 ```sh
