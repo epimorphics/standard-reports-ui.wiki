@@ -17,7 +17,7 @@ details.
 ## Operator Notes
 TODO
 
-## Table of Contents for Developer Notes
+## Developer Notes
 - [Additional Information](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information)
   * [Coding standards](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#coding-standards)
   * [Tests](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#tests)
