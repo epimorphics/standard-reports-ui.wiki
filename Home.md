@@ -15,3 +15,19 @@ Data](https://github.com/epimorphics/hmlr-linked-data/) project for more
 details.
 
 ## Table of Contents
+- [Additional Information](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information)
+  * [Coding standards](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#coding-standards)
+  * [Tests](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#tests)
+  * [Issues](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#issues)
+  * [Runtime Configuration environment variables](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#runtime-configuration-environment-variables)
+  * [Deployment](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#deployment)
+    + [entrypoint.sh features](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#entrypointsh-features)
+- [Running the app](https://github.com/epimorphics/standard-reports-ui/wiki/Running-the-app)
+  * [Locally](https://github.com/epimorphics/standard-reports-ui/wiki/Running-the-app#locally)
+    + [Running Rails as a server with a sub-directory via Makefile](https://github.com/epimorphics/standard-reports-ui/wiki/Running-the-app#running-rails-as-a-server-with-a-sub-directory-via-makefile)
+  * [As a docker container](https://github.com/epimorphics/standard-reports-ui/wiki/Running-the-app#as-a-docker-container)
+  * [Development and Production mode](https://github.com/epimorphics/standard-reports-ui/wiki/Running-the-app#development-and-production-mode)
+- [Running the Standard Reports Manager](https://github.com/epimorphics/standard-reports-ui/wiki/Running-the-Standard-Reports-Manager)
+  * [Building and running from standard reports manager repository](https://github.com/epimorphics/standard-reports-ui/wiki/Running-the-Standard-Reports-Manager#building-and-running-from-standard-reports-manager-repository)
+  * [Running an existing ECR image](https://github.com/epimorphics/standard-reports-ui/wiki/Running-the-Standard-Reports-Manager#running-an-existing-ecr-image)
+  * [Running as a docker container](https://github.com/epimorphics/standard-reports-ui/wiki/Running-the-Standard-Reports-Manager#running-as-a-docker-container)
