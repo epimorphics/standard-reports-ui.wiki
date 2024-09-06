@@ -14,7 +14,10 @@ Please see the other repositories in the [HM Land Registry Open
 Data](https://github.com/epimorphics/hmlr-linked-data/) project for more
 details.
 
-## Table of Contents
+## Operator Notes
+TODO
+
+## Table of Contents for Developer Notes
 - [Additional Information](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information)
   * [Coding standards](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#coding-standards)
   * [Tests](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#tests)
