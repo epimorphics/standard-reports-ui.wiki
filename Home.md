@@ -15,14 +15,26 @@ Data](https://github.com/epimorphics/hmlr-linked-data/) project for more
 details.
 
 ## Operator Notes
-TODO
+### Runtime Configuration environment variables
+
+We use a number of environment variables to determine the runtime behaviour of
+the application:
+
+| name                       | description                                                             | default value              |
+| -------------------------- | ----------------------------------------------------------------------- | -------------------------- |
+| `API_SERVICE_URL`          | The base URL from which data is accessed, including the HTTP scheme eg. | None                       |
+|                            | <http://localhost:8081> if running a `standard-reports-manager service` locally         |                            |
+|                            | <http://standard-reports-manager:8080>  if running a `standard-reports-manager docker` image locally    |                            |
+| `SECRET_KEY_BASE`          | See [description](https://api.rubyonrails.org/classes/Rails/Application.html#method-i-secret_key_base). | |
+|                            | For `development` mode a acceptable value is already configured, in production mode this should be set to the output of `rails secret`. | |
+|                            | This is handled automatically when starting a docker container, or the `server` `make` target | |
+| `SENTRY_API_KEY`           | The DSN for sending reports to the PPD Sentry account                   | None                       |
 
 ## Developer Notes
 - [Additional Information](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information)
   * [Coding standards](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#coding-standards)
   * [Tests](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#tests)
   * [Issues](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#issues)
-  * [Runtime Configuration environment variables](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#runtime-configuration-environment-variables)
   * [Deployment](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#deployment)
     + [entrypoint.sh features](https://github.com/epimorphics/standard-reports-ui/wiki/Additional-Information#entrypointsh-features)
 - [Running the app](https://github.com/epimorphics/standard-reports-ui/wiki/Running-the-app)
