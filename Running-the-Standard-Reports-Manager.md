@@ -66,7 +66,7 @@ docker network create dnet
 
 ### Running as a docker container
 
-Take a copy of the latest Manager development configuation file
+Take a copy of the latest Manager development configuration file
 
 ```sh
 wget -O test/fixtures/conf/app.conf https://raw.githubusercontent.com/epimorphics/standard-reports-manager/master/dev/app.conf
